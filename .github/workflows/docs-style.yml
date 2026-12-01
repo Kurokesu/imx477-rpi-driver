@@ -1,4 +1,4 @@
-name: Lint
+name: Docs style
 
 on:
   push:
@@ -11,5 +11,5 @@ permissions:
   contents: read
 
 jobs:
-  docs:
+  markdown:
     uses: Kurokesu/ci/.github/workflows/markdown-lint.yml@main
